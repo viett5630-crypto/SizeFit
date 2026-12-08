@@ -1,0 +1,14 @@
+bin/
+obj/
+dist/
+tools/
+.dotnet/
+.dotnet-home/
+.nuget/
+.appdata/
+.localappdata/
+LocalLow/
+.vs/
+TestResults/
+*.user
+*.zip

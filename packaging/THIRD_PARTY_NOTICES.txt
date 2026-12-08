@@ -1,0 +1,28 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+==============================================
+
+SizeFit v0.3.0 bundles the following third-party components:
+
+1. qpdf 12.4.3 (qpdf.exe, qpdf30.dll)
+   Website: https://qpdf.readthedocs.io/ / https://github.com/qpdf/qpdf
+   Copyright (c) 2005-2021 Jay Berkenbilt
+   Copyright (c) 2022-2026 Jay Berkenbilt and Manfred Holger
+   License: Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+   (Versions of qpdf prior to version 7 were released under Artistic License 2.0.)
+
+   The qpdf Windows mingw64 binary distribution additionally includes:
+   - MinGW-w64 / GCC runtime libraries (libgcc_s_seh-1.dll, libstdc++-6.dll,
+     libwinpthread-1.dll): GCC Runtime Library Exception v3.1 / ZPL-2.1 & MIT.
+   - zlib / libjpeg-turbo / OpenSSL statically or dynamically linked by qpdf 12.4.3
+     as distributed in qpdf-12.4.3-mingw64.zip.
+
+2. .NET 8 Runtime & Windows Desktop Runtime (8.0.x, self-contained win-x64)
+   Copyright (c) .NET Foundation and Contributors
+   License: MIT License (https://github.com/dotnet/runtime/blob/main/LICENSE.TXT)
